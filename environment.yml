@@ -1,0 +1,13 @@
+name: insurance_pricing_ui
+channels:
+  - snowflake
+  - nodefaults
+dependencies:
+  - snowflake-snowpark-python
+  - snowflake-ml-python
+  - pandas
+  - numpy
+  - scikit-learn
+  - xgboost
+
+
